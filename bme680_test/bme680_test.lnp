@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"bme680_test\startup_stm32f103xb.o"
+"bme680_test\main.o"
+"bme680_test\gpio.o"
+"bme680_test\i2c.o"
+"bme680_test\usart.o"
+"bme680_test\stm32f1xx_it.o"
+"bme680_test\stm32f1xx_hal_msp.o"
+"bme680_test\stm32f1xx_hal_gpio_ex.o"
+"bme680_test\stm32f1xx_hal_i2c.o"
+"bme680_test\stm32f1xx_hal.o"
+"bme680_test\stm32f1xx_hal_rcc.o"
+"bme680_test\stm32f1xx_hal_rcc_ex.o"
+"bme680_test\stm32f1xx_hal_gpio.o"
+"bme680_test\stm32f1xx_hal_dma.o"
+"bme680_test\stm32f1xx_hal_cortex.o"
+"bme680_test\stm32f1xx_hal_pwr.o"
+"bme680_test\stm32f1xx_hal_flash.o"
+"bme680_test\stm32f1xx_hal_flash_ex.o"
+"bme680_test\stm32f1xx_hal_exti.o"
+"bme680_test\stm32f1xx_hal_uart.o"
+"bme680_test\system_stm32f1xx.o"
+"bme680_test\bme680.o"
+--library_type=microlib --strict --scatter "bme680_test\bme680_test.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "bme680_test.map" -o bme680_test\bme680_test.axf
