@@ -1,4 +1,13 @@
 *** Using Compiler 'V5.06 update 7 (build 960)', folder: 'E:\keil536\ARM\ARMCC\Bin'
 Build target 'bme680_test'
-"bme680_test\bme680_test.axf" - 0 Error(s), 0 Warning(s).
+compiling main.c...
+../Core/Src/main.c(237): warning:  #177-D: variable "p_hpa"  was declared but never referenced
+      int32_t p_hpa = (int32_t)(pressure / 100);  // 转换�? hPa
+../Core/Src/main.c(238): warning:  #177-D: variable "p_frac"  was declared but never referenced
+      int32_t p_frac = (int32_t)(pressure % 100); // 小数部分
+../Core/Src/main.c: 2 warnings, 0 errors
+linking...
+Program Size: Code=12494 RO-data=526 RW-data=20 ZI-data=1292  
+FromELF: creating hex file...
+"bme680_test\bme680_test.axf" - 0 Error(s), 2 Warning(s).
 Build Time Elapsed:  00:00:02
